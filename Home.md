@@ -1,4 +1,4 @@
-********Welcome to the tianchi_project wiki!
+[赛事主页](http://tianchi.aliyun.com)
 
 ### 数据说明
 
