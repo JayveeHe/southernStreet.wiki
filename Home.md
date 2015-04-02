@@ -8,6 +8,7 @@
 
 `物品种类(distinct item_category): 8898`
 
+`train_item物品(distinct item_id): 445623`
 
 ### 数据预处理结果
 
