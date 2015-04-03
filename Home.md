@@ -1,5 +1,7 @@
 [赛事主页](http://tianchi.aliyun.com)
 
+[赛题思路](https://github.com/BUPT-768/tianchi_project/wiki/%E8%B5%9B%E9%A2%98%E6%80%9D%E8%B7%AF)
+
 ### 数据说明
 
 `用户(distinct user_id): 10000`
